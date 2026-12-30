@@ -1,9 +1,9 @@
 <p align="center"><img src="pictures/logo.png" width="112" alt="Landing's logo"></p>
 <h1 align="center">Landing</h1>
 <p align="center">A glass dock that takes the place of the Windows taskbar.<br>Free beta for Windows 11.</p>
-<p align="center"><a href="https://github.com/Shahzad152/landing/releases/latest/download/Landing-Setup-4.0.0.exe"><b>Download Landing 4.0.0</b></a> (1.6 MB)</p>
+<p align="center"><a href="https://github.com/Shahzad152/Landing/releases/latest/download/Landing-Setup.exe"><b>Download Landing</b></a> (1.6 MB)</p>
 
-<p align="center"><a href="https://github.com/Shahzad152/landing/releases/latest/download/Landing-Touchdown.mp4"><img src="pictures/film.jpg" alt="Landing's glass dock coming down over a runway at night, with the words Cleared to land"></a><br><a href="https://github.com/Shahzad152/landing/releases/latest/download/Landing-Touchdown.mp4">Get the film</a> (33 seconds, with sound)</p>
+<p align="center"><a href="https://github.com/Shahzad152/Landing/releases/download/v4.0.0/Landing-Touchdown.mp4"><img src="pictures/film.jpg" alt="Landing's glass dock coming down over a runway at night, with the words Cleared to land"></a><br><a href="https://github.com/Shahzad152/Landing/releases/download/v4.0.0/Landing-Touchdown.mp4">Get the film</a> (33 seconds, with sound)</p>
 
 ![Five docks with system, music, volume, brightness and recent file widgets](pictures/docks.png)
 
@@ -20,11 +20,11 @@
 
 ## Install
 
-1. Download and open `Landing-Setup-4.0.0.exe`. It installs for you only, so it needs no admin rights.
+1. Download and open `Landing-Setup.exe`. It installs for you only, so it needs no admin rights.
 2. Windows may say **"Windows protected your PC"**, because this beta is not signed yet. If you trust it, press **More info**, then **Run anyway**.
 3. Landing hides the Windows taskbar while it runs, and starts with Windows. You can turn both off in **Settings > Windows**.
 
-To check your download, run `Get-FileHash Landing-Setup-4.0.0.exe` in PowerShell. It should give:
+To check your download, run `Get-FileHash Landing-Setup.exe` in PowerShell. For 4.0.0 it should give:
 
 ```
 fa379d1250b7925420d88fdc698a6819daab31066242308cfa19129ad6690070
@@ -78,7 +78,7 @@ The code still says "Nimbus" in places: that was Landing's first name.
 
 ## Found a problem?
 
-[Open an issue](https://github.com/Shahzad152/landing/issues). Say what you did, what happened, your Windows version and your PC model. Please hide private things in screenshots.
+[Open an issue](https://github.com/Shahzad152/Landing/issues). Say what you did, what happened, your Windows version and your PC model. Please hide private things in screenshots.
 
 ## Licence
 
