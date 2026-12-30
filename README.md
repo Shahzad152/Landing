@@ -80,6 +80,13 @@ The code still says "Nimbus" in places: that was Landing's first name.
 
 [Open an issue](https://github.com/Shahzad152/Landing/issues). Say what you did, what happened, your Windows version and your PC model. Please hide private things in screenshots.
 
+## Support Landing
+
+Landing is free. If you like it and want to help, you can send any amount:
+
+- **PayPal:** `shadkhan7617835106@gmail.com`
+- **UPI (India):** `shadkhan7617835106@oksbi`
+
 ## Licence
 
 © 2026 Shahzad152. Landing is free software under the [GNU GPL, version 3](LICENSE): you may use, change and share it, and if you share your own version, its code must be open under the same licence. It comes with no warranty.
